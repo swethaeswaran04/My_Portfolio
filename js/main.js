@@ -30,6 +30,12 @@
       height: 1440
     },
 
+    // EDIT: Update your resume PDF path and download filename here
+    resume: {
+      url: 'pdf/SwethaResume.pdf',
+      filename: 'SwethaResume.pdf'
+    },
+
     typingRoles: [
       'Machine Learning Engineer',
       'Full-Stack Developer',
@@ -1805,7 +1811,28 @@
   }
 
   /* ------------------------------------------------------------------------
-     12. Prevent Top-Jump on Placeholder "#" Links
+     12. Resume Open + Download Handler
+     ------------------------------------------------------------------------ */
+  function initResumeDownload() {
+    const btn = document.getElementById('downloadResumeBtn');
+    const resume = PORTFOLIO_DATA.resume;
+    if (!btn || !resume) return;
+
+    btn.setAttribute('href', resume.url);
+
+    btn.addEventListener('click', function () {
+      const downloader = document.createElement('a');
+      downloader.href = resume.url;
+      downloader.setAttribute('download', resume.filename);
+      downloader.style.display = 'none';
+      document.body.appendChild(downloader);
+      downloader.click();
+      document.body.removeChild(downloader);
+    });
+  }
+
+  /* ------------------------------------------------------------------------
+     13. Prevent Top-Jump on Placeholder "#" Links
      ------------------------------------------------------------------------ */
   function initPlaceholderLinks() {
     document.addEventListener('click', function (event) {
@@ -1841,6 +1868,7 @@
     initRevealObserver();
     initAnimatedCounters();
     initEmailActions();
+    initResumeDownload();
     initPlaceholderLinks();
     initFooterYear();
   });
