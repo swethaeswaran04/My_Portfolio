@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Swetha E profile placeholder illustration">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#06b6d4" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0b1120" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="32" fill="url(#bg-grad)" />
+  <rect width="400" height="400" rx="32" fill="url(#glow)" />
+  <g opacity="0.14" stroke="#94a3b8" stroke-width="1">
+    <line x1="0" y1="80" x2="400" y2="80" />
+    <line x1="0" y1="160" x2="400" y2="160" />
+    <line x1="0" y1="240" x2="400" y2="240" />
+    <line x1="0" y1="320" x2="400" y2="320" />
+    <line x1="80" y1="0" x2="80" y2="400" />
+    <line x1="160" y1="0" x2="160" y2="400" />
+    <line x1="240" y1="0" x2="240" y2="400" />
+    <line x1="320" y1="0" x2="320" y2="400" />
+  </g>
+  <circle cx="200" cy="175" r="96" fill="none" stroke="url(#accent-grad)" stroke-width="2" stroke-dasharray="6 6" opacity="0.7" />
+  <circle cx="200" cy="152" r="44" fill="#1e293b" stroke="url(#accent-grad)" stroke-width="2.5" />
+  <path d="M126 266c8-36 37-58 74-58s66 22 74 58" fill="#1e293b" stroke="url(#accent-grad)" stroke-width="2.5" stroke-linecap="round" />
+  <text x="200" y="330" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="600" letter-spacing="2">SWETHA E</text>
+  <text x="200" y="356" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" letter-spacing="0.8">Replace with profile photo</text>
+</svg>
